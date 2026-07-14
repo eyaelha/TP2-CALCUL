@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette principale : bleu moderne (remplace le violet d'origine) -->
+    <color name="purple_200">#FF9DB8FF</color>
+    <color name="purple_500">#FF0A5BFF</color>
+    <color name="purple_700">#FF063C99</color>
+
+    <!-- Palette secondaire : vert menthe (remplace le turquoise d'origine) -->
+    <color name="teal_200">#FF5FE3C0</color>
+    <color name="teal_700">#FF128F73</color>
+
+    <!-- Couleurs de base -->
+    <color name="black">#FF121212</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Couleurs des touches de la calculatrice -->
+    <!-- Touches opérateurs : bleu vif (remplace l'orange d'origine) -->
+    <color name="orange">#FF0A84FF</color>
+    <!-- Touches fonctions (C, +/-, %) : gris clair adouci -->
+    <color name="gray_light">#FFD6D6DC</color>
+    <!-- Touches numériques : gris anthracite -->
+    <color name="gray_dark">#FF2C2C2E</color>
+</resources>
